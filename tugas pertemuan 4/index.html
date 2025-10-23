@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>John Doe | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">John.</div>
+      <nav>
+        <ul>
+          <li><a href="work.html">Works</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hi, I am John,<br>Creative Technologist</h1>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        <a href="#" class="btn">Download Resume</a>
+      </div>
+      <div class="hero-image">
+        <img src="img/profile.jpg" alt="John Doe">
+      </div>
+    </section>
+
+    <!-- Recent Posts -->
+    <section class="mb-4">
+      <div class="section-title">
+        <h2>Recent Posts</h2>
+        <a href="blog.html">View all</a>
+      </div>
+      <div class="post-card">
+        <img src="img/illustration.png" alt="Post 1">
+        <div class="text">
+          <h3>Making a design system from scratch</h3>
+          <div class="post-meta">12 Feb 2020  |  Design, Pattern</div>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        </div>
+      </div>
+      <div class="post-card">
+        <img src="img/type.png" alt="Post 2">
+        <div class="text">
+          <h3>Creating pixel perfect icons in Figma</h3>
+          <div class="post-meta">12 Feb 2020  |  Figma, Icon Design</div>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Works -->
+    <section>
+      <h2 class="mb-4">Featured Works</h2>
+      <div class="work-card">
+        <img src="img/dashboard.png" alt="Dashboard">
+        <div class="text">
+          <div class="meta">2020  |  Dashboard</div>
+          <h3>Designing Dashboards</h3>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+          <a href="work-detail.html" style="color: var(--accent); font-weight: 500;">View Project →</a>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="img/components.png" alt="Components">
+        <div class="text">
+          <div class="meta">2020  |  Mobile</div>
+          <h3>Vibrant Portraits of 2020</h3>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+          <a href="#" style="color: var(--accent); font-weight: 500;">View Project →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="social-icons">
+        <a href="#"><span>FB</span></a>
+        <a href="#"><span>IG</span></a>
+        <a href="#"><span>TW</span></a>
+        <a href="#"><span>LI</span></a>
+      </div>
+      <div class="copyright">Copyright ©2020 John Doe</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('.navbar ul');
+      nav.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog | John Doe</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">John.</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Works</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container blog-list">
+    <h1 class="mb-4">Blog</h1>
+
+    <article>
+      <h2>UI Interactions of the week</h2>
+      <span class="meta">12 Feb 2020  |  Express, Handlebars</span>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+    </article>
+
+    <article>
+      <h2>The Forgotten Art of Spacing</h2>
+      <span class="meta">10 Feb 2020  |  Express, Handlebars</span>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+    </article>
+
+    <article>
+      <h2>Designing with Real Data</h2>
+      <span class="meta">8 Feb 2020  |  Express, Handlebars</span>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="social-icons">
+        <a href="#"><span>FB</span></a>
+        <a href="#"><span>IG</span></a>
+        <a href="#"><span>TW</span></a>
+        <a href="#"><span>LI</span></a>
+      </div>
+      <div class="copyright">Copyright ©2020 John Doe</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('.navbar ul');
+      nav.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>

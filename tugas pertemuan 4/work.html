@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Work | John Doe</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">John.</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html" class="active">Works</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="mb-4">Work</h1>
+
+    <div class="work-card">
+      <img src="img/dashboard.png" alt="Dashboard">
+      <div class="text">
+        <div class="meta">2020  |  Dashboard</div>
+        <h3>Designing Dashboards</h3>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        <a href="work-detail.html" style="color: var(--accent); font-weight: 500;">View Project →</a>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="img/components.png" alt="Components">
+      <div class="text">
+        <div class="meta">2020  |  Mobile</div>
+        <h3>Vibrant Portraits of 2020</h3>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        <a href="#" style="color: var(--accent); font-weight: 500;">View Project →</a>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="img/illustration.png" alt="Illustration">
+      <div class="text">
+        <div class="meta">2020  |  Illustration</div>
+        <h3>36 Days of Malayalam Type</h3>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+        <a href="#" style="color: var(--accent); font-weight: 500;">View Project →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="social-icons">
+        <a href="#"><span>FB</span></a>
+        <a href="#"><span>IG</span></a>
+        <a href="#"><span>TW</span></a>
+        <a href="#"><span>LI</span></a>
+      </div>
+      <div class="copyright">Copyright ©2020 John Doe</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('.navbar ul');
+      nav.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
